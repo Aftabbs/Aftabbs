@@ -4,6 +4,8 @@ I build production AI that enterprises can trust: agents that plan and act, retr
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammed%20Aftab-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-aftab-526b7a257/)
 [![X](https://img.shields.io/badge/X-@BsAftab-000000?logo=x&logoColor=white)](https://x.com/BsAftab)
+[![Bluesky](https://img.shields.io/badge/Bluesky-@aftabmd-0285FF?logo=bluesky&logoColor=white)](https://bsky.app/profile/aftabmd.bsky.social)
+[![Peerlist](https://img.shields.io/badge/Peerlist-aftabmd-00AA45)](https://peerlist.io/aftabmd)
 [![Medium](https://img.shields.io/badge/Medium-@aftab001x-12100E?logo=medium&logoColor=white)](https://medium.com/@aftab001x)
 [![Email](https://img.shields.io/badge/Email-aftab001x%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:aftab001x@gmail.com)
 
@@ -13,7 +15,7 @@ I build production AI that enterprises can trust: agents that plan and act, retr
 - **Agentic AI for financial services.** Multi-agent workflows, Text-to-SQL and RAG analytics, and governance (identity, human approval, audit logs) on AWS Bedrock.
 - **Evaluation and observability.** Testing AI behaviour in CI, tracing agents with OpenTelemetry, and scoring output quality.
 
-### Open source: 25+ merged PRs
+### Open source: 40+ merged PRs
 
 | Project | What I fixed or added |
 | --- | --- |
