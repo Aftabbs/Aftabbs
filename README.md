@@ -32,6 +32,7 @@ I build production AI that enterprises can trust: agents that plan and act, retr
 
 | Project | What it does |
 | --- | --- |
+| [**Table Anything**](https://github.com/Aftabbs/table-anything) | Turn a PDF table into a CSV, and get a list of the rows you should not trust, each with a picture of the source. `pipx install table-anything` |
 | [**BehaviorCI**](https://github.com/Aftabbs/BehaviourCI) | CI for LLM behaviour: describe how your AI feature should behave, and it generates adversarial tests and blocks the PR when behaviour regresses. `npx behaviourci demo` |
 | [**greenwash**](https://github.com/Aftabbs/greenwash) | Catches coding agents that weaken your tests and then report success. Deterministic: reads `git diff`, no model, no API key. |
 | [**Native Place**](https://github.com/Aftabbs/native-place) | Find the train to your hometown: any town in India, official 2026 timetable, fares and festival specials. [Live ↗](https://native-place.pages.dev) |
